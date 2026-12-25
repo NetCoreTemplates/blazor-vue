@@ -14,6 +14,8 @@ Read the skill for the task before starting it, even if your tools don't load sk
 |---|---|
 | Add or change database tables, migrations, CRUD or query APIs | [autoquery](.claude/skills/autoquery/SKILL.md) |
 | Create, protect, call or test any other API | [servicestack-api](.claude/skills/servicestack-api/SKILL.md) |
+| Send emails, or run slow, retryable or scheduled work | [servicestack-jobs](.claude/skills/servicestack-jobs/SKILL.md) |
+| Accept, store and serve uploaded files | [servicestack-uploads](.claude/skills/servicestack-uploads/SKILL.md) |
 | Load or save data, forms and grids in interactive Vue components | [servicestack-vue](.claude/skills/servicestack-vue/SKILL.md) |
 | Load data in Blazor pages and protect them | [servicestack-blazor](.claude/skills/servicestack-blazor/SKILL.md) |
 
